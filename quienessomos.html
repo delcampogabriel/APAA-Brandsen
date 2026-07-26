@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>¿Quiénes somos? | APAA Brandsen</title>
+  <meta name="description" content="Conocé la historia de APAA Brandsen y las actividades que realizamos para cuidar a los animales de nuestro pueblo.">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="header">
+    <div class="header__contenedor">
+
+      <a href="index.html" class="header__logo">
+        <img src="img/APAA PNG.png" alt="Logo APAA Brandsen" class="header__logo-img img-adaptable">
+        <span class="header__logo-texto">APAA Brandsen</span>
+      </a>
+
+      <nav class="header__navegacion" aria-label="Navegación principal">
+        <ul class="header__lista-navegacion">
+          <li class="header__item-navegacion item-navegacion"><a href="index.html" class="header__enlace">Inicio</a></li>
+          <li class="header__item-navegacion item-navegacion"><a href="quienessomos.html" class="header__enlace header__enlace--activo">¿Quiénes somos?</a></li>
+          <li class="header__item-navegacion item-navegacion"><a href="testimonios.html" class="header__enlace">Testimonios</a></li>
+          <li class="header__item-navegacion item-navegacion"><a href="adopta.html" class="header__enlace">Adopta</a></li>
+          <li class="header__item-navegacion item-navegacion"><a href="donaciones.html" class="header__enlace">Donaciones</a></li>
+          <li class="header__item-navegacion item-navegacion"><a href="contacto.html" class="header__enlace">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <button type="button" class="header__menu-movil" aria-label="Abrir menú" aria-expanded="false" aria-controls="header-navegacion">
+        <span class="header__menu-movil-linea"></span>
+        <span class="header__menu-movil-linea"></span>
+        <span class="header__menu-movil-linea"></span>
+      </button>
+
+    </div>
+  </header>
+
+  <main class="main">
+
+    <section class="sobre-nosotros" aria-labelledby="sobre-nosotros-titulo">
+      <div class="sobre-nosotros__contenedor">
+
+        <figure class="sobre-nosotros__figura">
+          <img
+            src="img/QuienesSomos.jpg"
+            alt="Integrantes de APAA Brandsen junto a animales rescatados en las instalaciones del refugio"
+            class="sobre-nosotros__imagen img-adaptable"
+          >
+        </figure>
+
+        <div class="sobre-nosotros__contenido">
+          <h1 id="sobre-nosotros-titulo" class="sobre-nosotros__titulo titulo-seccion">¿Quiénes somos?</h1>
+          <p class="sobre-nosotros__texto texto-normal">
+            Somos una organización sin fines de lucro nacida en Brandsen, formada por
+            vecinos y vecinas que decidieron dar un paso más para ayudar a los animales
+            abandonados de nuestra comunidad. Desde nuestros inicios nos dedicamos a
+            rescatar, alimentar, curar y encontrar un hogar responsable para cada
+            animalito que llega a nosotros.
+          </p>
+          <p class="sobre-nosotros__texto texto-normal">
+            Además de las adopciones, impulsamos campañas de concientización sobre la
+            tenencia responsable y el bienestar animal, porque creemos que la prevención
+            es tan importante como el rescate.
+          </p>
+
+          <h2 class="sobre-nosotros__subtitulo">Nuestro trabajo se sostiene gracias a:</h2>
+          <ul class="sobre-nosotros__lista">
+            <li class="sobre-nosotros__item texto-normal">El esfuerzo de voluntarios y voluntarias</li>
+            <li class="sobre-nosotros__item texto-normal">Donaciones económicas y de insumos de la comunidad</li>
+            <li class="sobre-nosotros__item texto-normal">Familias adoptantes responsables</li>
+          </ul>
+
+          <a href="contacto.html" class="sobre-nosotros__cta btn-secundario">Sumate como voluntario</a>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="actividades" aria-labelledby="actividades-titulo">
+      <div class="actividades__contenedor">
+        <h2 id="actividades-titulo" class="actividades__titulo titulo-seccion">Nuestras actividades</h2>
+        <p class="actividades__descripcion texto-normal">
+          Estas son algunas de las tareas que realizamos día a día para cuidar a los
+          animales de Brandsen.
+        </p>
+
+        <div class="actividades__carrusel" data-carrusel>
+          <button type="button" class="flecha-deslizar" data-carrusel-anterior aria-label="Actividad anterior">
+            <img src="img/flechaizquierda.png" alt="" class="iconos-redes">
+          </button>
+
+          <div class="actividades__grid" data-carrusel-pista>
+            <article class="actividades__tarjeta card-animalito">
+              <img src="img/Rescate.jpg" alt="Voluntario rescatando a un perro en situación de calle" class="actividades__tarjeta-imagen img-adaptable">
+              <div class="actividades__tarjeta-contenido">
+                <h3 class="actividades__tarjeta-titulo">Rescates</h3>
+                <p class="actividades__tarjeta-texto texto-normal">
+                  Respondemos a reportes de animales abandonados o en situación de calle
+                  en todo el pueblo, brindándoles atención inmediata.
+                </p>
+              </div>
+            </article>
+
+            <article class="actividades__tarjeta card-animalito">
+              <img src="img/Atencion.jpg" alt="Veterinario revisando a un gato rescatado" class="actividades__tarjeta-imagen img-adaptable">
+              <div class="actividades__tarjeta-contenido">
+                <h3 class="actividades__tarjeta-titulo">Atención veterinaria</h3>
+                <p class="actividades__tarjeta-texto texto-normal">
+                  Coordinamos controles de salud, vacunación y castraciones para todos
+                  los animales que pasan por el refugio.
+                </p>
+              </div>
+            </article>
+
+            <article class="actividades__tarjeta card-animalito">
+              <img src="img/Adopcion.png" alt="Familia conociendo a un perro para adoptar" class="actividades__tarjeta-imagen img-adaptable">
+              <div class="actividades__tarjeta-contenido">
+                <h3 class="actividades__tarjeta-titulo">Adopciones responsables</h3>
+                <p class="actividades__tarjeta-texto texto-normal">
+                  Evaluamos a cada familia postulante para asegurar que la adopción sea
+                  un compromiso de por vida.
+                </p>
+              </div>
+            </article>
+
+            <article class="actividades__tarjeta card-animalito">
+              <img src="img/Charla.jpg" alt="Charla de concientización sobre tenencia responsable en la plaza del pueblo" class="actividades__tarjeta-imagen img-adaptable">
+              <div class="actividades__tarjeta-contenido">
+                <h3 class="actividades__tarjeta-titulo">Concientización</h3>
+                <p class="actividades__tarjeta-texto texto-normal">
+                  Organizamos charlas y campañas en escuelas y espacios públicos sobre
+                  tenencia responsable y bienestar animal.
+                </p>
+              </div>
+            </article>
+          </div>
+
+          <button type="button" class="flecha-deslizar" data-carrusel-siguiente aria-label="Siguiente actividad">
+            <img src="img/flechaderecha.png" alt="" class="iconos-redes">
+          </button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="footer__contenedor">
+
+      <div class="footer__bloque footer__bloque--info">
+        <div class="footer__marca">
+          <img src="img/APAA PNG.png" alt="Logo APAA Brandsen" class="footer__logo">
+          <span class="footer__nombre">APAA Brandsen</span>
+        </div>
+        <p class="footer__descripcion texto-normal">
+          Organización sin fines de lucro dedicada al rescate y adopción de animales
+          en Brandsen.
+        </p>
+      </div>
+
+      <nav class="footer__bloque footer__bloque--enlaces" aria-label="Enlaces del sitio">
+        <h3 class="footer__titulo">Enlaces</h3>
+        <ul class="footer__lista">
+          <li class="footer__item"><a href="index.html" class="footer__enlace">Inicio</a></li>
+          <li class="footer__item"><a href="quienessomos.html" class="footer__enlace">¿Quiénes somos?</a></li>
+          <li class="footer__item"><a href="testimonios.html" class="footer__enlace">Testimonios</a></li>
+          <li class="footer__item"><a href="adopta.html" class="footer__enlace">Adopta</a></li>
+          <li class="footer__item"><a href="donaciones.html" class="footer__enlace">Donaciones</a></li>
+        </ul>
+      </nav>
+
+      <address class="footer__bloque footer__bloque--contacto">
+        <h3 class="footer__titulo">Contacto</h3>
+        <p class="footer__dato texto-normal">Ituzaingó 695, Brandsen, Buenos Aires</p>
+        <p class="footer__dato texto-normal">
+          <a href="tel:+5402223505858" class="footer__enlace">02223 505858</a>
+        </p>
+        <p class="footer__dato texto-normal">
+          <a href="mailto:contacto@apaabrandsen.org" class="footer__enlace">contacto@apaabrandsen.org</a>
+        </p>
+      </address>
+
+      <div class="footer__bloque footer__bloque--redes">
+        <h3 class="footer__titulo">Seguinos</h3>
+        <ul class="footer__lista-redes">
+          <li>
+            <a href="https://www.instagram.com/apaabrandsen/" class="footer__enlace-red" aria-label="Instagram de APAA Brandsen">
+              <img src="img/Instagram.png" alt="" class="iconos-redes"> Instagram
+            </a>
+          </li>
+          <li>
+            <a href="https://www.facebook.com/apaa.brandsen.9/" class="footer__enlace-red" aria-label="Facebook de APAA Brandsen">
+              <img src="img/Facebook.png" alt="" class="iconos-redes"> Facebook
+            </a>
+          </li>
+          <li>
+            <a href="https://wa.me/5402223505858" class="footer__enlace-red" aria-label="WhatsApp de APAA Brandsen">
+              <img src="img/Whatsapp.png" alt="" class="iconos-redes"> WhatsApp
+            </a>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="footer__copyright">
+      <p class="texto-normal">&copy; 2026 APAA Brandsen. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="js/interacciones.js"></script>
+</body>
+</html>

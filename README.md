@@ -1,0 +1,3 @@
+Proyecto: Web de APAA Brandsen
+La organización que elegí para realizar este trabajo es “APAA Brandsen”, es una organización sin fines de lucro, con origen en mi pueblo Brandsen. Es una organización sin fines de lucro que se dedica a rescatar, cuidar y dar en adopción a los animales abandonados o en situación de calle en el pueblo. También realizan campañas de concientización sobre la tenencia responsable y el bienestar animal.
+Del Campo Gabriel Agustin 121123/3

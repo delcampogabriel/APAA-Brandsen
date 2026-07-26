@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto | APAA Brandsen</title>
+  <meta name="description" content="Contactate con APAA Brandsen para adoptar, donar o sumarte como voluntario.">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="header">
+    <div class="header__contenedor">
+
+      <a href="index.html" class="header__logo">
+        <img src="img/APAA PNG.png" alt="Logo APAA Brandsen" class="header__logo-img img-adaptable">
+        <span class="header__logo-texto">APAA Brandsen</span>
+      </a>
+
+      <nav class="header__navegacion" aria-label="Navegación principal">
+        <ul class="header__lista-navegacion">
+          <li class="header__item-navegacion item-navegacion"><a href="index.html" class="header__enlace">Inicio</a></li>
+          <li class="header__item-navegacion item-navegacion"><a href="quienessomos.html" class="header__enlace">¿Quiénes somos?</a></li>
+          <li class="header__item-navegacion item-navegacion"><a href="testimonios.html" class="header__enlace">Testimonios</a></li>
+          <li class="header__item-navegacion item-navegacion"><a href="adopta.html" class="header__enlace">Adopta</a></li>
+          <li class="header__item-navegacion item-navegacion"><a href="donaciones.html" class="header__enlace">Donaciones</a></li>
+          <li class="header__item-navegacion item-navegacion"><a href="contacto.html" class="header__enlace header__enlace--activo">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <button type="button" class="header__menu-movil" aria-label="Abrir menú" aria-expanded="false" aria-controls="header-navegacion">
+        <span class="header__menu-movil-linea"></span>
+        <span class="header__menu-movil-linea"></span>
+        <span class="header__menu-movil-linea"></span>
+      </button>
+
+    </div>
+  </header>
+
+  <main class="main">
+
+    <section class="contacto" aria-labelledby="contacto-titulo">
+      <div class="contacto__contenedor">
+
+        <div class="contacto__info">
+          <h1 id="contacto-titulo" class="titulo-seccion">Contactanos</h1>
+          <p class="texto-normal">
+            Escribinos si querés adoptar, donar, ser voluntario o simplemente
+            conocer más sobre nuestro trabajo. Te respondemos a la brevedad.
+          </p>
+          <p class="texto-normal"><strong>Dirección:</strong> Ituzaingó 695, Brandsen, Buenos Aires</p>
+          <p class="texto-normal"><strong>Teléfono:</strong> 02223 505858</p>
+          <p class="texto-normal"><strong>Email:</strong> contacto@apaabrandsen.org</p>
+        </div>
+
+        <form class="form-contactar" id="form-contacto" action="/enviar-mensaje" method="post" novalidate>
+          <div
+            class="form-contactar__confirmacion"
+            id="confirmacion-envio"
+            role="status"
+            aria-live="polite"
+            hidden
+          >
+            Su mensaje ha sido enviado, la organización se contactará con usted.
+          </div>
+
+          <div>
+            <label for="contacto-nombre" class="campo-formulario">Nombre y apellido</label>
+            <input type="text" id="contacto-nombre" name="nombre" class="campo-texto" required>
+          </div>
+
+          <div>
+            <label for="contacto-email" class="campo-formulario">Correo electrónico</label>
+            <input type="email" id="contacto-email" name="email" class="campo-texto" required>
+          </div>
+
+          <div>
+            <label for="contacto-mensaje" class="campo-formulario">Mensaje</label>
+            <textarea id="contacto-mensaje" name="mensaje" class="campo-mensaje" required></textarea>
+          </div>
+
+          <button type="submit" class="btn-primario">Enviar mensaje</button>
+        </form>
+
+        <iframe
+          class="contacto__mapa"
+          src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d3261.6345003071674!2d-58.2359426!3d-35.1657351!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95a2c82b5d1a2a9b%3A0x87331f0a51ecad4c!2sAPAD%20Taller%20%22Manos%20Magicas%22!5e0!3m2!1ses!2sar!4v1785030465901!5m2!1ses!2sar" width="400" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+          title="Ubicación de APAA Brandsen en el mapa"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+        ></iframe>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="footer__contenedor">
+
+      <div class="footer__bloque footer__bloque--info">
+        <img src="img/APAA PNG.png" alt="Logo APAA Brandsen" class="footer__logo img-adaptable">
+        <p class="footer__descripcion texto-normal">
+          Organización sin fines de lucro dedicada al rescate y adopción de animales
+          en Brandsen.
+        </p>
+      </div>
+
+      <nav class="footer__bloque footer__bloque--enlaces" aria-label="Enlaces del sitio">
+        <h3 class="footer__titulo">Enlaces</h3>
+        <ul class="footer__lista">
+          <li class="footer__item"><a href="index.html" class="footer__enlace">Inicio</a></li>
+          <li class="footer__item"><a href="quienessomos.html" class="footer__enlace">¿Quiénes somos?</a></li>
+          <li class="footer__item"><a href="testimonios.html" class="footer__enlace">Testimonios</a></li>
+          <li class="footer__item"><a href="adopta.html" class="footer__enlace">Adopta</a></li>
+          <li class="footer__item"><a href="donaciones.html" class="footer__enlace">Donaciones</a></li>
+        </ul>
+      </nav>
+
+      <address class="footer__bloque footer__bloque--contacto">
+        <h3 class="footer__titulo">Contacto</h3>
+        <p class="footer__dato texto-normal">Ituzaingó 695, Brandsen, Buenos Aires</p>
+        <p class="footer__dato texto-normal">
+          <a href="tel:+5402223505858" class="footer__enlace">02223 505858</a>
+        </p>
+        <p class="footer__dato texto-normal">
+          <a href="mailto:contacto@apaabrandsen.org" class="footer__enlace">contacto@apaabrandsen.org</a>
+        </p>
+      </address>
+
+      <div class="footer__bloque footer__bloque--redes">
+        <h3 class="footer__titulo">Seguinos</h3>
+        <ul class="footer__lista-redes">
+          <li>
+            <a href="https://www.instagram.com/apaabrandsen/" class="footer__enlace-red" aria-label="Instagram de APAA Brandsen">
+              <img src="img/Instagram.png" alt="" class="iconos-redes"> Instagram
+            </a>
+          </li>
+          <li>
+            <a href="https://www.facebook.com/apaa.brandsen.9/" class="footer__enlace-red" aria-label="Facebook de APAA Brandsen">
+              <img src="img/Facebook.png" alt="" class="iconos-redes"> Facebook
+            </a>
+          </li>
+          <li>
+            <a href="https://wa.me/5402223505858" class="footer__enlace-red" aria-label="WhatsApp de APAA Brandsen">
+              <img src="img/Whatsapp.png" alt="" class="iconos-redes"> WhatsApp
+            </a>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="footer__copyright">
+      <p class="texto-normal">&copy; 2026 APAA Brandsen. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="js/interacciones.js"></script>
+</body>
+</html>

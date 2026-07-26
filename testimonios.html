@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Testimonios | APAA Brandsen</title>
+  <meta name="description" content="Historias de familias que adoptaron animales rescatados por APAA Brandsen.">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="header">
+    <div class="header__contenedor">
+
+      <a href="index.html" class="header__logo">
+        <img src="img/APAA PNG.png" alt="Logo APAA Brandsen" class="header__logo-img img-adaptable">
+        <span class="header__logo-texto">APAA Brandsen</span>
+      </a>
+
+      <nav class="header__navegacion" aria-label="Navegación principal">
+        <ul class="header__lista-navegacion">
+          <li class="header__item-navegacion item-navegacion"><a href="index.html" class="header__enlace">Inicio</a></li>
+          <li class="header__item-navegacion item-navegacion"><a href="quienessomos.html" class="header__enlace">¿Quiénes somos?</a></li>
+          <li class="header__item-navegacion item-navegacion"><a href="testimonios.html" class="header__enlace header__enlace--activo">Testimonios</a></li>
+          <li class="header__item-navegacion item-navegacion"><a href="adopta.html" class="header__enlace">Adopta</a></li>
+          <li class="header__item-navegacion item-navegacion"><a href="donaciones.html" class="header__enlace">Donaciones</a></li>
+          <li class="header__item-navegacion item-navegacion"><a href="contacto.html" class="header__enlace">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <button type="button" class="header__menu-movil" aria-label="Abrir menú" aria-expanded="false" aria-controls="header-navegacion">
+        <span class="header__menu-movil-linea"></span>
+        <span class="header__menu-movil-linea"></span>
+        <span class="header__menu-movil-linea"></span>
+      </button>
+
+    </div>
+  </header>
+
+  <main class="main">
+
+    <section class="pagina-listado" aria-labelledby="testimonios-titulo">
+      <div class="pagina-listado__contenedor">
+        <h1 id="testimonios-titulo" class="titulo-seccion">Historias con final feliz</h1>
+        <p class="pagina-listado__descripcion texto-normal">
+          Estas son algunas de las familias que ya abrieron su hogar a un animalito
+          rescatado por APAA Brandsen.
+        </p>
+
+        <div class="pagina-listado__carrusel" data-carrusel>
+          <button type="button" class="flecha-deslizar" data-carrusel-anterior aria-label="Anterior">
+            <img src="img/flechaizquierda.png" alt="" class="iconos-redes">
+          </button>
+
+          <div class="pagina-listado__grid" data-carrusel-pista>
+          <article class="card-testimonios">
+            <img src="img/Testimonio1.jpg" alt="Familia Gómez y Rocco junto a su animal adoptado en APAA Brandsen" class="card-testimonios__imagen">
+            <div class="card-testimonios__contenido">
+              <h2 class="card-testimonios__nombre">Familia Gómez y Rocco</h2>
+              <p class="card-testimonios__texto texto-normal">"Rocco llegó a nuestra casa hace un año y hoy es parte de la familia. Gracias a APAA por acompañarnos en todo el proceso."</p>
+            </div>
+          </article>
+          <article class="card-testimonios">
+            <img src="img/Testimonio2.jpg" alt="Marina y Michi junto a su animal adoptado en APAA Brandsen" class="card-testimonios__imagen">
+            <div class="card-testimonios__contenido">
+              <h2 class="card-testimonios__nombre">Marina y Michi</h2>
+              <p class="card-testimonios__texto texto-normal">"Adoptar a Michi fue la mejor decisión. El equipo de APAA nos asesoró en cada paso de la adopción."</p>
+            </div>
+          </article>
+          <article class="card-testimonios">
+            <img src="img/Testimonio3.jpg" alt="Familia Ramírez y Toby junto a su animal adoptado en APAA Brandsen" class="card-testimonios__imagen">
+            <div class="card-testimonios__contenido">
+              <h2 class="card-testimonios__nombre">Familia Ramírez y Toby</h2>
+              <p class="card-testimonios__texto texto-normal">"Toby estaba en situación de calle y hoy es el más consentido de la casa. Infinitamente agradecidos."</p>
+            </div>
+          </article>
+          <article class="card-testimonios">
+            <img src="img/Testimonio4.jpg" alt="Julieta y Coco junto a su animal adoptado en APAA Brandsen" class="card-testimonios__imagen">
+            <div class="card-testimonios__contenido">
+              <h2 class="card-testimonios__nombre">Julieta y Coco</h2>
+              <p class="card-testimonios__texto texto-normal">"Coco nos eligió a nosotros. Hoy no imaginamos la casa sin él."</p>
+            </div>
+          </article>
+          <article class="card-testimonios">
+            <img src="img/Testimonio5.jpg" alt="Familia Torres y Nina junto a su animal adoptado en APAA Brandsen" class="card-testimonios__imagen">
+            <div class="card-testimonios__contenido">
+              <h2 class="card-testimonios__nombre">Familia Torres y Nina</h2>
+              <p class="card-testimonios__texto texto-normal">"El proceso de adopción fue simple y muy contenido. Recomendamos a APAA a todo Brandsen."</p>
+            </div>
+          </article>
+          <article class="card-testimonios">
+            <img src="img/Testimonio6.jpg" alt="Pedro y Bruno junto a su animal adoptado en APAA Brandsen" class="card-testimonios__imagen">
+            <div class="card-testimonios__contenido">
+              <h2 class="card-testimonios__nombre">Pedro y Bruno</h2>
+              <p class="card-testimonios__texto texto-normal">"Bruno llegó tímido y hoy es el más juguetón del barrio."</p>
+            </div>
+          </article>
+          </div>
+
+          <button type="button" class="flecha-deslizar" data-carrusel-siguiente aria-label="Siguiente">
+            <img src="img/flechaderecha.png" alt="" class="iconos-redes">
+          </button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="footer__contenedor">
+
+      <div class="footer__bloque footer__bloque--info">
+        <div class="footer__marca">
+          <img src="img/APAA PNG.png" alt="Logo APAA Brandsen" class="footer__logo">
+          <span class="footer__nombre">APAA Brandsen</span>
+        </div>
+        <p class="footer__descripcion texto-normal">
+          Organización sin fines de lucro dedicada al rescate y adopción de animales
+          en Brandsen.
+        </p>
+      </div>
+
+      <nav class="footer__bloque footer__bloque--enlaces" aria-label="Enlaces del sitio">
+        <h3 class="footer__titulo">Enlaces</h3>
+        <ul class="footer__lista">
+          <li class="footer__item"><a href="index.html" class="footer__enlace">Inicio</a></li>
+          <li class="footer__item"><a href="quienessomos.html" class="footer__enlace">¿Quiénes somos?</a></li>
+          <li class="footer__item"><a href="testimonios.html" class="footer__enlace">Testimonios</a></li>
+          <li class="footer__item"><a href="adopta.html" class="footer__enlace">Adopta</a></li>
+          <li class="footer__item"><a href="donaciones.html" class="footer__enlace">Donaciones</a></li>
+        </ul>
+      </nav>
+
+      <address class="footer__bloque footer__bloque--contacto">
+        <h3 class="footer__titulo">Contacto</h3>
+        <p class="footer__dato texto-normal">Ituzaingó 695, Brandsen, Buenos Aires</p>
+        <p class="footer__dato texto-normal">
+          <a href="tel:+5402223505858" class="footer__enlace">02223 505858</a>
+        </p>
+        <p class="footer__dato texto-normal">
+          <a href="mailto:contacto@apaabrandsen.org" class="footer__enlace">contacto@apaabrandsen.org</a>
+        </p>
+      </address>
+
+      <div class="footer__bloque footer__bloque--redes">
+        <h3 class="footer__titulo">Seguinos</h3>
+        <ul class="footer__lista-redes">
+          <li>
+            <a href="https://www.instagram.com/apaabrandsen/" class="footer__enlace-red" aria-label="Instagram de APAA Brandsen">
+              <img src="img/Instagram.png" alt="" class="iconos-redes"> Instagram
+            </a>
+          </li>
+          <li>
+            <a href="https://www.facebook.com/apaa.brandsen.9/" class="footer__enlace-red" aria-label="Facebook de APAA Brandsen">
+              <img src="img/Facebook.png" alt="" class="iconos-redes"> Facebook
+            </a>
+          </li>
+          <li>
+            <a href="https://wa.me/5402223505858" class="footer__enlace-red" aria-label="WhatsApp de APAA Brandsen">
+              <img src="img/Whatsapp.png" alt="" class="iconos-redes"> WhatsApp
+            </a>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="footer__copyright">
+      <p class="texto-normal">&copy; 2026 APAA Brandsen. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="js/interacciones.js"></script>
+</body>
+</html>

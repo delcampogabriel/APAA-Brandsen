@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>APAA Brandsen | Rescate y adopción de animales</title>
+  <meta name="description" content="APAA Brandsen es una organización sin fines de lucro dedicada a rescatar, cuidar y dar en adopción a los animales abandonados de Brandsen.">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="header">
+    <div class="header__contenedor">
+
+      <a href="index.html" class="header__logo">
+        <img src="img/APAA PNG.png" alt="Logo APAA Brandsen" class="header__logo-img img-adaptable">
+        <span class="header__logo-texto">APAA Brandsen</span>
+      </a>
+
+      <nav class="header__navegacion" aria-label="Navegación principal">
+        <ul class="header__lista-navegacion">
+          <li class="header__item-navegacion item-navegacion"><a href="index.html" class="header__enlace header__enlace--activo">Inicio</a></li>
+          <li class="header__item-navegacion item-navegacion"><a href="quienessomos.html" class="header__enlace">¿Quiénes somos?</a></li>
+          <li class="header__item-navegacion item-navegacion"><a href="testimonios.html" class="header__enlace">Testimonios</a></li>
+          <li class="header__item-navegacion item-navegacion"><a href="adopta.html" class="header__enlace">Adopta</a></li>
+          <li class="header__item-navegacion item-navegacion"><a href="donaciones.html" class="header__enlace">Donaciones</a></li>
+          <li class="header__item-navegacion item-navegacion"><a href="contacto.html" class="header__enlace">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <button type="button" class="header__menu-movil" aria-label="Abrir menú" aria-expanded="false" aria-controls="header-navegacion">
+        <span class="header__menu-movil-linea"></span>
+        <span class="header__menu-movil-linea"></span>
+        <span class="header__menu-movil-linea"></span>
+      </button>
+
+    </div>
+  </header>
+
+  <main class="main">
+
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" id="inicio" aria-labelledby="hero-titulo">
+      <div class="hero__contenedor">
+        <div class="hero__contenido">
+          <h1 id="hero-titulo" class="hero__titulo">Somos APAA</h1>
+          <p class="hero__descripcion texto-normal">
+            En APAA Brandsen rescatamos, cuidamos y damos en adopción a los animales
+            abandonados o en situación de calle de nuestro pueblo. Trabajamos todos los
+            días para que cada perro y gato encuentre una familia que lo quiera.
+          </p>
+          <a href="quienessomos.html" class="hero__cta btn-primario">Conoce más</a>
+        </div>
+        <figure class="hero__figura">
+          <img
+            src="img/Hero.jpg"
+            alt="Voluntarios de APAA Brandsen alimentando a un perro rescatado en el refugio"
+            class="hero__imagen img-adaptable"
+          >
+        </figure>
+      </div>
+    </section>
+
+    <!-- ===================== ESTADÍSTICAS ===================== -->
+    <section class="stats" aria-labelledby="stats-titulo">
+      <div class="stats__contenedor">
+        <h2 id="stats-titulo" class="titulo-seccion" style="grid-column: 1 / -1;">Lo que logramos juntos</h2>
+
+        <div class="items-stats">
+          <span class="items-stats__numero">450</span>
+          <p class="items-stats__etiqueta texto-normal">Animales rescatados</p>
+        </div>
+
+        <div class="items-stats">
+          <span class="items-stats__numero">380</span>
+          <p class="items-stats__etiqueta texto-normal">Animales adoptados</p>
+        </div>
+
+        <div class="items-stats">
+          <span class="items-stats__numero">8</span>
+          <p class="items-stats__etiqueta texto-normal">Años de trabajo</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== TESTIMONIOS (preview) ===================== -->
+    <section class="carrusel-testimonios" aria-labelledby="testimonios-titulo">
+      <div class="carrusel__contenedor" data-carrusel>
+        <h2 id="testimonios-titulo" class="carrusel__titulo">Historias con final feliz</h2>
+
+        <div class="carrusel__controles-y-pista">
+          <button type="button" class="flecha-deslizar" data-carrusel-anterior aria-label="Testimonio anterior">
+            <img src="img/flechaizquierda.png" alt="" class="iconos-redes">
+          </button>
+
+          <ul class="carrusel__pista" data-carrusel-pista>
+            <li>
+              <article class="card-testimonios">
+                <img src="img/Testimonio1.jpg" alt="Familia Gómez junto a Rocco, su perro adoptado en APAA Brandsen" class="card-testimonios__imagen">
+                <div class="card-testimonios__contenido">
+                  <h3 class="card-testimonios__nombre">Familia Gómez y Rocco</h3>
+                  <p class="card-testimonios__texto texto-normal">
+                    "Rocco llegó a nuestra casa hace un año y hoy es parte de la
+                    familia. Gracias a APAA por acompañarnos en todo el proceso."
+                  </p>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="card-testimonios">
+                <img src="img/Testimonio2.jpg" alt="Marina junto a Michi, su gata adoptada en APAA Brandsen" class="card-testimonios__imagen">
+                <div class="card-testimonios__contenido">
+                  <h3 class="card-testimonios__nombre">Marina y Michi</h3>
+                  <p class="card-testimonios__texto texto-normal">
+                    "Adoptar a Michi fue la mejor decisión. El equipo de APAA nos
+                    asesoró en cada paso de la adopción."
+                  </p>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="card-testimonios">
+                <img src="img/Testimonio3.jpg" alt="Familia Ramírez junto a Toby, su perro adoptado en APAA Brandsen" class="card-testimonios__imagen">
+                <div class="card-testimonios__contenido">
+                  <h3 class="card-testimonios__nombre">Familia Ramírez y Toby</h3>
+                  <p class="card-testimonios__texto texto-normal">
+                    "Toby estaba en situación de calle y hoy es el más consentido
+                    de la casa. Infinitamente agradecidos con la organización."
+                  </p>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="card-testimonios">
+                <img src="img/Testimonio4.jpg" alt="Julieta junto a Coco, su animal adoptado en APAA Brandsen" class="card-testimonios__imagen">
+                <div class="card-testimonios__contenido">
+                  <h3 class="card-testimonios__nombre">Julieta y Coco</h3>
+                  <p class="card-testimonios__texto texto-normal">
+                    "Coco nos eligió a nosotros. Hoy no imaginamos la casa sin él."
+                  </p>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="card-testimonios">
+                <img src="img/Testimonio5.jpg" alt="Familia Torres junto a Nina, su animal adoptado en APAA Brandsen" class="card-testimonios__imagen">
+                <div class="card-testimonios__contenido">
+                  <h3 class="card-testimonios__nombre">Familia Torres y Nina</h3>
+                  <p class="card-testimonios__texto texto-normal">
+                    "El proceso de adopción fue simple y muy contenido. Recomendamos
+                    a APAA a todo Brandsen."
+                  </p>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="card-testimonios">
+                <img src="img/Testimonio6.jpg" alt="Pedro junto a Bruno, su animal adoptado en APAA Brandsen" class="card-testimonios__imagen">
+                <div class="card-testimonios__contenido">
+                  <h3 class="card-testimonios__nombre">Pedro y Bruno</h3>
+                  <p class="card-testimonios__texto texto-normal">
+                    "Bruno llegó tímido y hoy es el más juguetón del barrio."
+                  </p>
+                </div>
+              </article>
+            </li>
+          </ul>
+
+          <button type="button" class="flecha-deslizar" data-carrusel-siguiente aria-label="Siguiente testimonio">
+            <img src="img/flechaderecha.png" alt="" class="iconos-redes">
+          </button>
+        </div>
+
+        <div class="carrusel__cta">
+          <a href="testimonios.html" class="btn-secundario">Ver más testimonios</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== ADOPTA (preview) ===================== -->
+    <section class="carrusel-adopciones" aria-labelledby="adopta-titulo">
+      <div class="carrusel__contenedor" data-carrusel>
+        <h2 id="adopta-titulo" class="carrusel__titulo">Ayudanos a encontrarles un hogar</h2>
+
+        <div class="carrusel__controles-y-pista">
+          <button type="button" class="flecha-deslizar" data-carrusel-anterior aria-label="Animal anterior">
+            <img src="img/flechaizquierda.png" alt="" class="iconos-redes">
+          </button>
+
+          <ul class="carrusel__pista" data-carrusel-pista>
+            <li>
+              <article class="card-adopciones">
+                <img src="img/Adoptar1.jpg" alt="Luna, perra mestiza en adopción, de aproximadamente 2 años" class="card-adopciones__imagen">
+                <div class="card-adopciones__contenido">
+                  <h3 class="card-adopciones__nombre">Luna</h3>
+                  <p class="card-adopciones__texto texto-normal">
+                    Perra mestiza, 2 años aprox. Vacunada, esterilizada y muy sociable
+                    con niños y otros animales.
+                  </p>
+                  <a href="contacto.html" class="card-adopciones__cta btn-primario">Quiero adoptarla</a>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="card-adopciones">
+                <img src="img/Adoptar2.jpeg" alt="Simón, gato atigrado en adopción, de aproximadamente 1 año" class="card-adopciones__imagen">
+                <div class="card-adopciones__contenido">
+                  <h3 class="card-adopciones__nombre">Simón</h3>
+                  <p class="card-adopciones__texto texto-normal">
+                    Gato atigrado, 1 año aprox. Castrado, con sus vacunas al día y
+                    muy tranquilo.
+                  </p>
+                  <a href="contacto.html" class="card-adopciones__cta btn-primario">Quiero adoptarlo</a>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="card-adopciones">
+                <img src="img/Adoptar3.png" alt="Max, perro mediano en adopción, de aproximadamente 3 años" class="card-adopciones__imagen">
+                <div class="card-adopciones__contenido">
+                  <h3 class="card-adopciones__nombre">Max</h3>
+                  <p class="card-adopciones__texto texto-normal">
+                    Perro mediano, 3 años aprox. Muy juguetón, ideal para una casa
+                    con patio.
+                  </p>
+                  <a href="contacto.html" class="card-adopciones__cta btn-primario">Quiero adoptarlo</a>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="card-adopciones">
+                <img src="img/Adoptar4.jpg" alt="Frida, gata negra en adopción, de aproximadamente 6 meses" class="card-adopciones__imagen">
+                <div class="card-adopciones__contenido">
+                  <h3 class="card-adopciones__nombre">Frida</h3>
+                  <p class="card-adopciones__texto texto-normal">
+                    Gata negra, 6 meses aprox. Muy cariñosa, se lleva bien con otros
+                    gatos.
+                  </p>
+                  <a href="contacto.html" class="card-adopciones__cta btn-primario">Quiero adoptarla</a>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="card-adopciones">
+                <img src="img/Adoptar5.png" alt="Tom, perro grande en adopción, de aproximadamente 4 años" class="card-adopciones__imagen">
+                <div class="card-adopciones__contenido">
+                  <h3 class="card-adopciones__nombre">Tom</h3>
+                  <p class="card-adopciones__texto texto-normal">
+                    Perro grande, 4 años aprox. Tranquilo, ideal para acompañar a
+                    personas mayores.
+                  </p>
+                  <a href="contacto.html" class="card-adopciones__cta btn-primario">Quiero adoptarlo</a>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="card-adopciones">
+                <img src="img/Adoptar6.jpg" alt="Pelusa, gata blanca en adopción, de aproximadamente 2 años" class="card-adopciones__imagen">
+                <div class="card-adopciones__contenido">
+                  <h3 class="card-adopciones__nombre">Pelusa</h3>
+                  <p class="card-adopciones__texto texto-normal">
+                    Gata blanca, 2 años aprox. Esterilizada, curiosa y muy activa.
+                  </p>
+                  <a href="contacto.html" class="card-adopciones__cta btn-primario">Quiero adoptarla</a>
+                </div>
+              </article>
+            </li>
+          </ul>
+
+          <button type="button" class="flecha-deslizar" data-carrusel-siguiente aria-label="Siguiente animal">
+            <img src="img/flechaderecha.png" alt="" class="iconos-redes">
+          </button>
+        </div>
+
+        <div class="carrusel__cta">
+          <a href="adopta.html" class="btn-secundario">Ver todos los animales en adopción</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== BANNER DE DONACIONES (preview) ===================== -->
+    <section class="banner-donar" aria-labelledby="donaciones-titulo">
+      <div class="banner-donar__contenedor">
+        <h2 id="donaciones-titulo" class="banner-donar__titulo">Si querés ayudarnos, podés hacerlo de estas formas</h2>
+
+        <div class="banner-donar__opciones">
+          <div class="banner-donar__opcion">
+            <img src="img/Donacion1.png" alt="" class="banner-donar__icono">
+            <h3>Ayuda económica</h3>
+            <p class="texto-normal">Donaciones vía transferencia o Mercado Pago.</p>
+          </div>
+          <div class="banner-donar__separador" aria-hidden="true"></div>
+          <div class="banner-donar__opcion">
+            <img src="img/Donacion2.png" alt="" class="banner-donar__icono">
+            <h3>Donaciones en insumos</h3>
+            <p class="texto-normal">Alimento, mantas, ropita de abrigo y más.</p>
+          </div>
+        </div>
+
+        <div class="carrusel__cta">
+          <a href="donaciones.html" class="btn-secundario">Ver todas las formas de ayudar</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="footer__contenedor">
+
+      <div class="footer__bloque footer__bloque--info">
+        <div class="footer__marca">
+          <img src="img/APAA PNG.png" alt="Logo APAA Brandsen" class="footer__logo">
+          <span class="footer__nombre">APAA Brandsen</span>
+        </div>
+        <p class="footer__descripcion texto-normal">
+          Organización sin fines de lucro dedicada al rescate y adopción de animales
+          en Brandsen.
+        </p>
+      </div>
+
+      <nav class="footer__bloque footer__bloque--enlaces" aria-label="Enlaces del sitio">
+        <h3 class="footer__titulo">Enlaces</h3>
+        <ul class="footer__lista">
+          <li class="footer__item"><a href="index.html" class="footer__enlace">Inicio</a></li>
+          <li class="footer__item"><a href="quienessomos.html" class="footer__enlace">¿Quiénes somos?</a></li>
+          <li class="footer__item"><a href="testimonios.html" class="footer__enlace">Testimonios</a></li>
+          <li class="footer__item"><a href="adopta.html" class="footer__enlace">Adopta</a></li>
+          <li class="footer__item"><a href="donaciones.html" class="footer__enlace">Donaciones</a></li>
+        </ul>
+      </nav>
+
+      <address class="footer__bloque footer__bloque--contacto">
+        <h3 class="footer__titulo">Contacto</h3>
+        <p class="footer__dato texto-normal">Ituzaingó 695, Brandsen, Buenos Aires</p>
+        <p class="footer__dato texto-normal">
+          <a href="tel:+5402223505858" class="footer__enlace">02223 505858</a>
+        </p>
+        <p class="footer__dato texto-normal">
+          <a href="mailto:contacto@apaabrandsen.org" class="footer__enlace">contacto@apaabrandsen.org</a>
+        </p>
+      </address>
+
+      <div class="footer__bloque footer__bloque--redes">
+        <h3 class="footer__titulo">Seguinos</h3>
+        <ul class="footer__lista-redes">
+          <li>
+            <a href="https://www.instagram.com/apaabrandsen/" class="footer__enlace-red" aria-label="Instagram de APAA Brandsen">
+              <img src="img/Instagram.png" alt="" class="iconos-redes"> Instagram
+            </a>
+          </li>
+          <li>
+            <a href="https://www.facebook.com/apaa.brandsen.9/" class="footer__enlace-red" aria-label="Facebook de APAA Brandsen">
+              <img src="img/Facebook.png" alt="" class="iconos-redes"> Facebook
+            </a>
+          </li>
+          <li>
+            <a href="https://wa.me/5402223505858" class="footer__enlace-red" aria-label="WhatsApp de APAA Brandsen">
+              <img src="img/Whatsapp.png" alt="" class="iconos-redes"> WhatsApp
+            </a>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="footer__copyright">
+      <p class="texto-normal">&copy; 2026 APAA Brandsen. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="js/interacciones.js"></script>
+</body>
+</html>
